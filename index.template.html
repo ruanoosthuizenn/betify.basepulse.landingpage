@@ -179,6 +179,64 @@
   .faq .row .ans b{color:var(--yellow);font-weight:700;}
   .faq .row .ans a{color:var(--green-lt);font-weight:600;text-decoration:underline;}
 
+  /* ============ SECTION 5b : THE LIVE DRAW / FIVE FINALISTS (yellow accent, green win) ============ */
+  .draw{position:relative;padding:calc(var(--k)*92) 0 calc(var(--k)*96);overflow:hidden;}
+  .draw .in{max-width:calc(var(--k)*1440);margin:0 auto;padding:0 calc(var(--k)*60);text-align:center;}
+  .draw .eyebrow{display:inline-block;margin:0 0 calc(var(--k)*22);
+    font-family:'Barlow Condensed','DejaVu Sans Condensed',Impact,sans-serif;font-style:italic;font-weight:700;
+    text-transform:uppercase;letter-spacing:.06em;font-size:calc(var(--k)*15);line-height:1;
+    color:var(--blue);background:var(--yellow);border-radius:999px;padding:calc(var(--k)*8) calc(var(--k)*20);}
+  .draw h2{margin:0 auto calc(var(--k)*24);text-align:center;color:#fff;
+    font-size:calc(var(--k)*38);line-height:calc(var(--k)*40);letter-spacing:.004em;
+    width:calc(var(--k)*760);transform:scaleX(1.43);transform-origin:center center;}
+  .draw h2 em{font-style:normal;color:var(--yellow);}
+  .draw .lead{max-width:calc(var(--k)*720);margin:0 auto calc(var(--k)*54);
+    font-size:calc(var(--k)*18);line-height:calc(var(--k)*28);color:rgba(255,255,255,.85);}
+  .draw .lead b{color:#fff;font-weight:700;}
+  .keys{display:flex;justify-content:center;gap:calc(var(--k)*20);
+    width:calc(var(--k)*1044);margin:0 auto calc(var(--k)*40);}
+  .key{flex:1 1 0;max-width:calc(var(--k)*196);background:rgba(255,255,255,.055);
+    border:calc(var(--k)*1.6) solid rgba(255,255,255,.16);border-radius:calc(var(--k)*14);
+    padding:calc(var(--k)*26) calc(var(--k)*14) calc(var(--k)*22);
+    animation:keyglow 5s ease-in-out infinite;will-change:box-shadow,border-color;}
+  .key:nth-child(1){animation-delay:0s;}
+  .key:nth-child(2){animation-delay:1s;}
+  .key:nth-child(3){animation-delay:2s;}
+  .key:nth-child(4){animation-delay:3s;}
+  .key:nth-child(5){animation-delay:4s;}
+  @keyframes keyglow{
+    0%,20%,100%{border-color:rgba(255,255,255,.16);box-shadow:none;}
+    8%,12%{border-color:rgba(0,209,34,.75);box-shadow:0 0 calc(var(--k)*26) rgba(0,209,34,.5);}
+  }
+  .key .num{font-family:'Anton','Barlow Condensed',Impact,sans-serif;font-size:calc(var(--k)*22);
+    line-height:1;letter-spacing:.06em;color:rgba(255,255,255,.5);}
+  .key .ico{width:calc(var(--k)*46);height:calc(var(--k)*46);margin:calc(var(--k)*16) auto;color:var(--yellow);}
+  .key .ico svg{width:100%;height:100%;display:block;}
+  .key .lbl{font-family:'Barlow Condensed','DejaVu Sans Condensed',Impact,sans-serif;font-style:italic;
+    font-weight:700;text-transform:uppercase;font-size:calc(var(--k)*12.5);letter-spacing:.04em;color:rgba(255,255,255,.7);}
+  .draw .foot{margin:0 auto calc(var(--k)*36);font-family:'Barlow Condensed','DejaVu Sans Condensed',Impact,sans-serif;
+    font-style:italic;font-weight:700;text-transform:uppercase;font-size:calc(var(--k)*16);letter-spacing:.03em;color:var(--yellow);}
+  .draw .cta{display:inline-block;background:var(--green);color:#07130A;border-radius:999px;font-weight:600;
+    text-align:center;width:calc(var(--k)*210);height:calc(var(--k)*50);line-height:calc(var(--k)*50);font-size:calc(var(--k)*17);
+    transition:transform .16s ease,box-shadow .16s ease;}
+  .draw .cta:hover{transform:translateY(-1px);box-shadow:0 calc(var(--k)*8) calc(var(--k)*22) rgba(0,209,34,.35);}
+
+  /* ============ COMPLIANCE (licensing requirement — must ship) ============ */
+  .compliance{position:relative;padding:calc(var(--k)*44) 0 calc(var(--k)*66);
+    border-top:calc(var(--k)*1) solid rgba(255,255,255,.14);}
+  .compliance .in{max-width:calc(var(--k)*1044);margin:0 auto;padding:0 calc(var(--k)*60);text-align:center;}
+  .compliance .b18{display:inline-flex;align-items:center;justify-content:center;
+    width:calc(var(--k)*42);height:calc(var(--k)*42);margin-bottom:calc(var(--k)*16);
+    border:calc(var(--k)*2) solid rgba(255,255,255,.7);border-radius:50%;
+    font-family:'Anton','Barlow Condensed',Impact,sans-serif;font-size:calc(var(--k)*15);color:#fff;letter-spacing:.02em;}
+  .compliance p{margin:0 auto calc(var(--k)*8);max-width:calc(var(--k)*760);
+    font-size:calc(var(--k)*13.5);line-height:calc(var(--k)*21);color:rgba(255,255,255,.72);}
+  .compliance p b{color:rgba(255,255,255,.92);font-weight:600;}
+  .compliance p.strong{color:rgba(255,255,255,.9);font-weight:600;}
+  .compliance a{color:var(--green-lt);font-weight:600;text-decoration:underline;}
+
+  @media (prefers-reduced-motion: reduce){ .key{animation:none;} }
+
   /* ============ TABLET ============ */
   @media (min-width:1600px){ :root{--k:1.11111px;} }
   @media (max-width:1340px){
@@ -221,6 +279,23 @@
     .faq .chev{width:18px;height:18px;margin-left:14px;}
     .faq .chev::before,.faq .chev::after{top:8px;width:11px;height:2.4px;}
     .faq .row .ans{padding:0 18px 18px;font-size:14px;line-height:1.55;}
+
+    .draw{padding:48px 0 50px;}
+    .draw .in{padding:0 20px;}
+    .draw .eyebrow{font-size:12px;margin-bottom:16px;padding:7px 16px;}
+    .draw h2{font-size:26px;line-height:1.08;width:auto;margin-bottom:16px;transform:scaleX(1.28);}
+    .draw .lead{font-size:15px;line-height:1.6;margin-bottom:30px;max-width:none;}
+    .keys{width:100%;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+    .key{flex:0 0 calc((100% - 20px)/3);max-width:none;padding:18px 10px 16px;border-radius:12px;animation:none;}
+    .key .ico{width:38px;height:38px;margin:12px auto;}
+    .key .num{font-size:18px;} .key .lbl{font-size:11px;}
+    .draw .foot{font-size:14px;margin-bottom:26px;}
+    .draw .cta{width:100%;height:auto;line-height:1.2;padding:15px 16px;font-size:15px;}
+
+    .compliance{padding:30px 0 44px;}
+    .compliance .in{padding:0 20px;}
+    .compliance p{font-size:13px;line-height:1.55;max-width:none;}
+    .compliance .b18{width:40px;height:40px;font-size:14px;}
   }
 </style>
 </head>
@@ -241,12 +316,12 @@
     <p class="hero-sub"><span class="g">DJ Speedsta</span>, in association with <b>Betify x FKN x Base Pulse</b>, is<br>handing one winner the keys live on <b>Saturday 3 October</b></p>
 
     <div class="tiles">
-      <a class="tl1" href="https://betify.co.za"><img src="__TILE1__" alt="R50 for 1 spin"></a>
-      <a class="tl2" href="https://betify.co.za"><img src="__TILE2__" alt="R100 for 3 spins — Speedsta's pick"></a>
-      <a class="tl3" href="https://betify.co.za"><img src="__TILE3__" alt="R200 for 7 spins"></a>
+      <a class="tl1" href="https://betify.co.za" data-utm="hero_r50"><img src="__TILE1__" alt="R50 for 1 spin"></a>
+      <a class="tl2" href="https://betify.co.za" data-utm="hero_r100"><img src="__TILE2__" alt="R100 for 3 spins — Speedsta's pick"></a>
+      <a class="tl3" href="https://betify.co.za" data-utm="hero_r200"><img src="__TILE3__" alt="R200 for 7 spins"></a>
     </div>
 
-    <a class="cta" href="https://betify.co.za">Spin for the GTI</a>
+    <a class="cta" href="https://betify.co.za" data-utm="hero">Spin for the GTI</a>
     <div class="micro">You'll finish your entry in about 30 secs on our official partner, <b>Betify</b> &nbsp;&middot;&nbsp; 18+ only</div>
 
     <div class="count">
@@ -283,12 +358,32 @@
           <p>Speedsta hosts the <b>live draw on Saturday 3 October</b> and one winner takes the GTI home</p>
         </div></td>
       </tr></table>
-      <a class="btn" href="https://betify.co.za"><img src="__BTN_Y__" alt="Spin for the GTI"></a>
+      <a class="btn" href="https://betify.co.za" data-utm="howitworks"><img src="__BTN_Y__" alt="Spin for the GTI"></a>
     </div>
   </section>
   <!-- ---------- SECTION 3 (car / VRRRPHA) — BLOCKED: needs assets/car.png + reference ---------- -->
   <!-- ---------- SECTION 4 (gallery) — BLOCKED: needs assets/gallery.png + reference ---------- -->
   <!-- ---------- SECTION 5 (Speedsta quote) — BLOCKED: needs assets/quote.jpg + reference ---------- -->
+
+  <!-- ---------- SECTION 5b : THE LIVE DRAW / FIVE FINALISTS ---------- -->
+  <section class="draw" id="thedraw">
+    <div class="in">
+      <span class="eyebrow">The live draw</span>
+      <h2 class="disp">Five finalists. Five keys.<br><em>One</em> starts the engine</h2>
+      <p class="lead">A certified RNG draws <b>five finalists</b> from every Spin Number in the pool. They join DJ Speedsta live on stage on <b>Saturday 3 October</b> — each finalist is handed a key to the GTI. Only one key fires the ignition, and the winner is decided right there, on air.</p>
+
+      <div class="keys">
+        <div class="key"><div class="num">01</div><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.3 10.3 20 20"/><path d="M17.5 17.5l2.3-2.3"/><path d="M14.8 14.8l2.3-2.3"/></svg></div><div class="lbl">Finalist</div></div>
+        <div class="key"><div class="num">02</div><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.3 10.3 20 20"/><path d="M17.5 17.5l2.3-2.3"/><path d="M14.8 14.8l2.3-2.3"/></svg></div><div class="lbl">Finalist</div></div>
+        <div class="key"><div class="num">03</div><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.3 10.3 20 20"/><path d="M17.5 17.5l2.3-2.3"/><path d="M14.8 14.8l2.3-2.3"/></svg></div><div class="lbl">Finalist</div></div>
+        <div class="key"><div class="num">04</div><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.3 10.3 20 20"/><path d="M17.5 17.5l2.3-2.3"/><path d="M14.8 14.8l2.3-2.3"/></svg></div><div class="lbl">Finalist</div></div>
+        <div class="key"><div class="num">05</div><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7.5" r="4"/><path d="M10.3 10.3 20 20"/><path d="M17.5 17.5l2.3-2.3"/><path d="M14.8 14.8l2.3-2.3"/></svg></div><div class="lbl">Finalist</div></div>
+      </div>
+
+      <p class="foot">Only one key starts the engine — decided live, Saturday 3 October</p>
+      <a class="cta" href="https://betify.co.za" data-utm="thedraw">Spin for the GTI</a>
+    </div>
+  </section>
 
   <!-- ---------- SECTION 6 : FAQ ---------- -->
   <section class="faq" id="faq">
@@ -337,6 +432,17 @@
   </section>
 
   <!-- ---------- SECTION 7 (footer artwork) — BLOCKED: needs assets/footer.png + reference ---------- -->
+
+  <!-- ---------- COMPLIANCE (licensing requirement — must ship) ---------- -->
+  <section class="compliance" id="compliance">
+    <div class="in">
+      <span class="b18">18+</span>
+      <p class="strong">18+ only. Winners know when to stop. Play responsibly.</p>
+      <p>Licensed by the Eastern Cape Gambling Board, Bookmaker Licence <b>ECBM 032</b>. Betify (Pty) Ltd.</p>
+      <p>Struggling with gambling? South African Responsible Gambling Foundation: <a href="tel:0800006008">0800 006 008</a>, or WhatsApp <b>HELP</b> to <a href="https://wa.me/27766750710">076 675 0710</a>.</p>
+      <p>Full competition T&amp;Cs apply.</p>
+    </div>
+  </section>
 </div>
 
 <script>
@@ -351,6 +457,31 @@
     if(e=document.getElementById('cm'))e.textContent=pad(m);
   }
   tick(); setInterval(tick,1000);
+})();
+
+/* ---- UTM decoration on every Betify CTA (handover §8.1) ----
+   One place to change the outbound URL. Each anchor carries data-utm=<section>
+   so we can see which section converts. Fixed campaign params always win;
+   inbound Meta click-ids are forwarded for attribution continuity.
+   To also forward inbound utm_* through to Betify, flip FORWARD_INBOUND_UTMS. */
+(function(){
+  var FIXED={utm_source:'basepulse',utm_medium:'referral',utm_campaign:'speedsta_gti'};
+  var FORWARD_KEYS=['fbclid','fbc','fbp'];       // Meta click-ids
+  var FORWARD_INBOUND_UTMS=false;                // set true to pass inbound utm_* through
+  var inbound=new URLSearchParams(location.search);
+  var links=document.querySelectorAll('a[href*="betify"]');
+  for(var i=0;i<links.length;i++){
+    var a=links[i], u;
+    try{ u=new URL(a.getAttribute('href'), location.href); }catch(e){ continue; }
+    for(var k in FIXED){ if(FIXED.hasOwnProperty(k)) u.searchParams.set(k,FIXED[k]); }
+    u.searchParams.set('utm_content', a.getAttribute('data-utm')||'site');
+    if(FORWARD_INBOUND_UTMS){
+      inbound.forEach(function(v,key){ if(key.indexOf('utm_')===0) u.searchParams.set(key,v); });
+      u.searchParams.set('utm_content', a.getAttribute('data-utm')||'site'); // keep per-section content
+    }
+    for(var j=0;j<FORWARD_KEYS.length;j++){ if(inbound.has(FORWARD_KEYS[j])) u.searchParams.set(FORWARD_KEYS[j], inbound.get(FORWARD_KEYS[j])); }
+    a.setAttribute('href', u.toString());
+  }
 })();
 </script>
 </body>
